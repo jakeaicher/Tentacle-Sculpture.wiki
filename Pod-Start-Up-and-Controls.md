@@ -32,6 +32,6 @@ This is a guide to ensuring proper powering on and powering off of a Biome Pod a
 
 1. The power can be now safely turned off using the power strips switch.
 
-### rebooting the RockPi
+### Rebooting the RockPi
 
 There is no way of rebooting the RockPi without turning off the power to the other components. If you wish to restart the RockPi, power off the Pod (see Powering Off) and power it back on again (see Powering On).
